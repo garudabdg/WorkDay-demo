@@ -1,0 +1,13 @@
+Replace Folder
+-app
+-config
+-database
+-public
+-resource
+-routes
+-composer.json
+Jalankan 
+
+-composer update
+-php artisan migrate
+-php artisan db:seed
